@@ -1,0 +1,1357 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                 PLANET FOOTWEAR / IDANA / PLAN P                            ║
+║       CORPORATE GOVERNANCE & OWNERSHIP RESEARCH ATLAS                         ║
+║       BẢN ĐỒ PHÁP NHÂN · SỞ HỮU · QUẢN TRỊ · LỊCH SỬ DOANH NGHIỆP             ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+PHIÊN BẢN       : 2.2 – EXPANDED MULTI-LAYER TREE ARCHITECTURE
+NGÀY CHỐT       : 23/11/2026
+NGÔN NGỮ        : Tiếng Việt (giữ nguyên thuật ngữ pháp lý tiếng Đức khi cần)
+ĐỊNH DẠNG       : TXT / UTF-8
+PHẠM VI          : Các pháp nhân Đức, quan hệ sở hữu được ghi nhận, ban quản lý,
+                   lịch sử pháp nhân, thương hiệu và hiện diện quốc tế được công bố.
+TRẠNG THÁI       : Bản nghiên cứu nguồn mở; chưa thay thế hồ sơ chứng thực từ cơ quan
+                   đăng ký doanh nghiệp hoặc tư vấn pháp lý.
+
+MỤC LỤC
+--------
+00. Tóm tắt điều hành
+01. Phạm vi, phương pháp và quy ước bằng chứng
+02. Kết luận cấu trúc tổng thể
+03. Nhánh A – Planet Footwear
+04. Nhánh B – Plan P
+05. Pháp nhân Dr. Brinkmann Shoes GmbH
+06. Lịch sử pháp nhân và các giao dịch sáp nhập
+07. Hiện diện quốc tế và dấu chân vận hành
+08. Nhân sự quản trị và đầu mối thương mại
+09. Bản đồ tổng thể và hệ sơ đồ phân nhánh đa lớp
+10. Các điểm chưa thể kết luận
+11. Kế hoạch xác minh tiếp theo
+12. Danh mục nguồn và đường dẫn
+13. Thuật ngữ pháp lý Đức–Việt
+14. Nhật ký hiệu chỉnh và kết luận cuối
+
+===============================================================================
+00. TÓM TẮT ĐIỀU HÀNH
+===============================================================================
+
+KẾT LUẬN CHÍNH
+---------------
+
+1. NHÁNH PLANET FOOTWEAR
+   Dữ liệu doanh nghiệp tổng hợp của Fusionbase ghi nhận chuỗi sở hữu:
+
+       TIM PIEPMEYER  [100% theo dữ liệu Fusionbase]
+       └── NHÁNH A · PLANET FOOTWEAR
+           └── Planet Footwear Holding GmbH [HRB 217501 · Osnabrück]
+               └── 100% → Planet Footwear GmbH [HRB 28810 · Dortmund]
+
+   Planet Footwear GmbH là pháp nhân vận hành chính tại Đức trong cấu trúc này.
+   Tim Piepmeyer được ghi nhận là Geschäftsführer. Planet Footwear Holding GmbH
+   được ghi nhận là cổ đông trực tiếp nắm 100% vốn Planet Footwear GmbH.
+   [S05][S06][S07]
+
+2. NHÁNH PLAN P
+   Dữ liệu Fusionbase ghi nhận một nhánh pháp nhân riêng:
+
+       TIM PIEPMEYER  [100% theo dữ liệu Fusionbase]
+       └── NHÁNH B · PLAN P
+           └── Plan P Holding GmbH [HRB 217036 · Osnabrück]
+               ├── 100% → Plan P GmbH [HRB 217063]
+               ├── 100% → Plan P VV GmbH [HRB 217079]
+               └── 15%  → Zebra Bar UG [HRB 219948] [Registercheck]
+
+   Registercheck còn ghi Plan P Holding GmbH có khoản tham gia 15% tại
+   Zebra Bar UG (HRB 219948). Đây là khoản đầu tư thiểu số, không phải sở hữu
+   toàn bộ. [S08][S09][S11][S12]
+
+3. QUAN HỆ GIỮA HAI HOLDING
+   Planet Footwear Holding GmbH và Plan P Holding GmbH là hai pháp nhân holding
+   riêng biệt, cùng được Fusionbase ghi nhận có Tim Piepmeyer sở hữu 100%.
+   Chưa có chứng cứ cho thấy một holding sở hữu holding còn lại. Vì vậy, sơ đồ
+   phù hợp hiện nay là HAI NHÁNH SONG SONG CÙNG CÓ CHỦ SỞ HỮU ĐƯỢC GHI NHẬN,
+   không phải một chuỗi holding mẹ–holding con. [S05][S08]
+
+4. DR. BRINKMANN SHOES GmbH
+   Đây là pháp nhân riêng mang tên Dr. Brinkmann Shoes GmbH, HRB 38547,
+   được ghi nhận đăng ký ngày 29/06/2026 tại Dortmund. Tim Piepmeyer được ghi
+   nhận là Geschäftsführer. Chưa xác minh được danh sách cổ đông và quan hệ
+   sở hữu của pháp nhân này với Planet Footwear Holding GmbH hoặc Planet
+   Footwear GmbH. Không tự động gộp pháp nhân này vào chuỗi sở hữu Planet
+   Footwear. [S13]
+
+5. HIỆN DIỆN QUỐC TẾ
+   Website doanh nghiệp công bố địa điểm tại Đức, Hong Kong, Dongguan (Trung Quốc)
+   và Việt Nam. Tên “Planet Footwear International Ltd.” được hiển thị ở cả
+   địa điểm Hong Kong và Việt Nam trên website hiện tại. Trang IDANA Group trước
+   đây gọi địa điểm Việt Nam là “Representative Office”. Chưa có mã đăng ký,
+   danh sách cổ đông hoặc hồ sơ pháp lý địa phương để xác lập các địa điểm này
+   là công ty con độc lập. [S01][S02]
+
+6. LỊCH SỬ PHÁP NHÂN
+   Pháp nhân tiền thân mang tên IDANA Schuhe GmbH có hợp đồng thành lập đề ngày
+   19/12/1995. Hồ sơ lịch sử cho thấy pháp nhân chuyển trụ sở từ Hagen sang
+   Dortmund và được đăng ký tại Dortmund HRB 28810 ngày 02/01/2017; sau đó đổi
+   tên thành Planet Footwear GmbH vào năm 2023. INDIGO Schuhe GmbH và IMAGO
+   Schuhe & Accessoires GmbH được ghi nhận sáp nhập vào pháp nhân nhận là IDANA
+   Schuhe GmbH trong tháng 01/2021. [S07]
+
+7. KẾT LUẬN MỨC ĐỘ
+   - Có cơ sở dữ liệu thứ cấp tương đối nhất quán để dựng chuỗi sở hữu của hai
+     holding đến Tim Piepmeyer.
+   - Chưa thu được bản danh sách cổ đông hiện hành có chứng thực để xác nhận
+     trực tiếp toàn bộ tỷ lệ sở hữu nêu trên.
+   - Có xung đột giữa CompanyHouse và Fusionbase/Registercheck về việc Dr.
+     Florian Biehl có còn là Geschäftsführer của Plan P Holding GmbH hay không.
+   - Quan hệ sở hữu của Dr. Brinkmann Shoes GmbH và các pháp nhân quốc tế vẫn mở.
+   - Chưa đủ căn cứ để gọi toàn bộ các nhánh là một tập đoàn hợp nhất đã xác minh.
+
+ĐÁNH GIÁ TỔNG QUAN
+------------------
+Cấu trúc có thể mô tả chắc chắn nhất hiện nay là một mạng lưới pháp nhân gồm:
+(i) nhánh Planet Footwear; (ii) nhánh Plan P; và (iii) pháp nhân Dr. Brinkmann
+Shoes GmbH có liên hệ về người điều hành nhưng chưa rõ chủ sở hữu. Hai nhánh
+holding đầu tiên có cùng cá nhân được dữ liệu tổng hợp ghi nhận là chủ sở hữu.
+Sự trùng lặp về cổ đông, Geschäftsführer, địa chỉ hoặc thương hiệu không tự nó
+chứng minh tất cả pháp nhân là công ty con của cùng một holding.
+
+===============================================================================
+01. PHẠM VI, PHƯƠNG PHÁP VÀ QUY ƯỚC BẰNG CHỨNG
+===============================================================================
+
+1.1. PHẠM VI
+------------
+Bản đồ tập trung vào:
+- Pháp nhân Đức và số đăng ký HRB.
+- Cổ đông (Gesellschafter), tỷ lệ sở hữu và chuỗi sở hữu.
+- Người quản lý/đại diện (Geschäftsführer), người được ủy quyền thương mại
+  (Prokurist) khi có dữ liệu.
+- Các công ty tiền nhiệm, công ty nhận sáp nhập và pháp nhân đã chấm dứt.
+- Địa điểm quốc tế và chức năng thương mại do doanh nghiệp công bố.
+- Những quan hệ chưa có hồ sơ đủ mạnh để xác nhận.
+
+Không bao gồm: điều tra tư nhân, dữ liệu cá nhân không cần thiết, đánh giá tín
+nhiệm, suy đoán tài sản cá nhân, hoặc kết luận pháp lý thay cho cơ quan đăng ký.
+
+1.2. THỨ BẬC NGUỒN
+------------------
+MỨC A – HỒ SƠ CƠ QUAN ĐĂNG KÝ / TÀI LIỆU GỐC
+  Aktueller Registerauszug, Chronologischer Registerauszug, Gesellschafterliste,
+  Gesellschaftsvertrag, Jahresabschluss được tải trực tiếp từ Handelsregister /
+  Unternehmensregister. Đây là cấp chứng cứ ưu tiên cao nhất.
+
+MỨC B – BẢN SAO / DỮ LIỆU ĐƯỢC TRÍCH XUẤT TỪ HỒ SƠ ĐĂNG KÝ
+  Các cổng tra cứu hiển thị lại nội dung hoặc ảnh chụp hồ sơ đăng ký. Cần kiểm tra
+  ngày trích xuất, phạm vi tài liệu và tuyên bố miễn trừ của nhà cung cấp.
+
+MỨC C – NỀN TẢNG TỔNG HỢP DOANH NGHIỆP
+  Fusionbase, Registercheck, CompanyHouse, OpenRegister. Hữu ích để phát hiện
+  cấu trúc và truy vết nhanh, nhưng có thể khác nhau về ngày cập nhật, cách ghép
+  dữ liệu và phân loại người quản lý. Không mặc nhiên xem là bản trích lục gốc.
+
+MỨC D – CÔNG BỐ CỦA DOANH NGHIỆP
+  Website chính thức, trang liên hệ, trang giới thiệu, trang tuyển dụng và danh
+  mục thương hiệu. Dùng để xác định thông tin do doanh nghiệp tự công bố; không
+  dùng riêng lẻ để chứng minh quyền sở hữu cổ phần.
+
+MỨC E – CHƯA XÁC MINH
+  Thiếu bản ghi gốc, các nguồn xung đột, hoặc thông tin chỉ xuất hiện gián tiếp.
+  Không lấp khoảng trống bằng suy đoán.
+
+1.3. NHÃN TRẠNG THÁI TRONG HỒ SƠ
+-------------------------------
+[ĐÃ ĐỐI CHIẾU]       Có ít nhất một nguồn dữ liệu trực tiếp/nguồn gần hồ sơ gốc
+                    và có thể đối chiếu với nguồn độc lập.
+[ĐƯỢC GHI NHẬN]     Nền tảng doanh nghiệp uy tín ghi nhận, nhưng chưa kiểm tra
+                    bản tài liệu gốc mới nhất.
+[DOANH NGHIỆP CÔNG BỐ] Thông tin lấy từ website chính thức của doanh nghiệp.
+[CHƯA XÁC MINH]     Chưa đủ bằng chứng để đưa vào cấu trúc sở hữu hoặc quản trị.
+[MÂU THUẪN]          Các nguồn đang hiển thị thông tin không thống nhất.
+[LỊCH SỬ]            Thông tin thuộc giai đoạn trước, không được xem là hiện tại.
+
+1.4. NGUYÊN TẮC PHÂN TÍCH
+-------------------------
+- Sở hữu ≠ điều hành ≠ quyền đại diện ≠ quyền kiểm soát thực tế.
+- Geschäftsführer không mặc nhiên là cổ đông.
+- Cùng một người làm Geschäftsführer ở nhiều công ty không đủ để chứng minh
+  một công ty sở hữu công ty còn lại.
+- Cùng địa chỉ đăng ký không tự chứng minh công ty mẹ–con.
+- Cùng tên thương mại/nhãn hiệu không tự chứng minh cùng chủ sở hữu pháp lý.
+- UBO do nền tảng tư nhân tính toán không đồng nghĩa với xác nhận trực tiếp từ
+  Transparenzregister hoặc tài liệu cơ quan có thẩm quyền.
+- Mọi tỷ lệ phần trăm phải gắn với đúng pháp nhân và đúng loại quan hệ.
+
+QUY ƯỚC ĐỌC SƠ ĐỒ CÂY
+------------------------
+  ├── / └──   Nhánh pháp nhân hoặc mối quan hệ con trong sơ đồ.
+  100% / 15%  Tỷ lệ sở hữu được nguồn tương ứng ghi nhận.
+  HRB         Mã đăng ký thương mại tại Đức.
+  “Chưa rõ”   Không có đủ tài liệu để đặt pháp nhân vào cây sở hữu.
+
+===============================================================================
+02. KẾT LUẬN CẤU TRÚC TỔNG THỂ
+===============================================================================
+
+2.1. SƠ ĐỒ SỞ HỮU ĐƯỢC GHI NHẬN
+--------------------------------
+
+                         ┌──────────────────────────────┐
+                         │        TIM PIEPMEYER         │
+                         │  100% tại mỗi holding*      │
+                         │  *Theo dữ liệu Fusionbase   │
+                         └──────────────┬───────────────┘
+                                        │
+                    ┌───────────────────┴───────────────────┐
+                    │                                       │
+           ┌────────▼─────────┐                    ┌────────▼─────────┐
+           │ NHÁNH A          │                    │ NHÁNH B          │
+           │ PLANET FOOTWEAR  │                    │ PLAN P           │
+           │ HOLDING GmbH     │                    │ HOLDING GmbH     │
+           │ HRB 217501       │                    │ HRB 217036       │
+           └────────┬─────────┘                    └────────┬─────────┘
+                    │ 100%                                  │
+           ┌────────▼──────────┐               ┌─────────────┼─────────────┐
+           │ PLANET FOOTWEAR   │             100%           100%          15%
+           │ GmbH · HRB 28810  │               │             │             │
+           └───────────────────┘         Plan P GmbH   Plan P VV GmbH  Zebra Bar UG
+                                          HRB 217063     HRB 217079     HRB 219948
+
+GHI CHÚ QUAN TRỌNG
+------------------
+A. Tỷ lệ 100% ở hai holding và công ty con được Fusionbase hiển thị. Cần lấy
+   Gesellschafterliste hiện hành từ Handelsregister để xác nhận pháp lý trực tiếp.
+B. Khoản 15% tại Zebra Bar UG được Registercheck hiển thị trong mạng lưới tham gia.
+   Chưa có danh sách cổ đông gốc của Zebra Bar UG trong bộ hồ sơ này.
+C. Sơ đồ không biểu diễn quan hệ Planet Footwear Holding sở hữu Plan P Holding,
+   hoặc ngược lại; không có chứng cứ như vậy được tìm thấy.
+D. Dr. Brinkmann Shoes GmbH tách khỏi sơ đồ trên vì chưa xác minh được chủ sở hữu.
+E. Các văn phòng/địa điểm quốc tế cũng không được vẽ như công ty con đã xác minh.
+
+2.2. BA LỚP CẦN TÁCH RIÊNG
+--------------------------
+LỚP 1 – QUYỀN SỞ HỮU
+  Tim Piepmeyer → Planet Footwear Holding → Planet Footwear GmbH.
+  Tim Piepmeyer → Plan P Holding → Plan P GmbH / Plan P VV GmbH.
+
+LỚP 2 – QUẢN TRỊ PHÁP NHÂN
+  Tim Piepmeyer được ghi nhận là Geschäftsführer tại nhiều pháp nhân trong
+  hai nhánh. Vai trò quản trị của Dr. Florian Biehl tại Plan P Holding còn
+  mâu thuẫn giữa các nguồn.
+
+LỚP 3 – VẬN HÀNH THƯƠNG MẠI
+  Planet Footwear công bố các đầu mối sales theo vùng tại Đức, Áo và quốc tế.
+  Đây là chức năng thương mại, không phải danh sách CEO hoặc Geschäftsführer
+  của toàn bộ pháp nhân quốc tế.
+
+===============================================================================
+03. NHÁNH A – PLANET FOOTWEAR
+===============================================================================
+
+3.1. PLANET FOOTWEAR HOLDING GmbH
+---------------------------------
+Tên pháp nhân       : Planet Footwear Holding GmbH
+Số đăng ký          : Amtsgericht Osnabrück, HRB 217501
+Địa chỉ             : Strubbergskamp 3, 49086 Osnabrück, Germany
+Ngày đăng ký        : 29/03/2022 (Fusionbase)
+Vốn điều lệ         : 25.000 EUR (Fusionbase)
+Geschäftsführer     : Tim Piepmeyer, được ghi nhận từ 29/03/2022
+Cổ đông             : Tim Piepmeyer – 100% (Fusionbase)
+Công ty tham gia    : Planet Footwear GmbH – 100% (Fusionbase)
+Mục đích đăng ký    : Quản lý tài sản của công ty thông qua việc tham gia đầu tư
+                      vào doanh nghiệp trong/ngoài nước; có thể đảm nhiệm quản lý
+                      tập trung và điều phối chính sách, kế hoạch kinh doanh của
+                      các công ty tham gia.
+
+ĐÁNH GIÁ
+  [ĐƯỢC GHI NHẬN] Chuỗi cổ đông và vai trò quản lý được Fusionbase trình bày rõ.
+  [CẦN HỒ SƠ GỐC] Lấy Gesellschafterliste mới nhất và aktueller Registerauszug.
+
+Nguồn: [S05]
+
+3.2. PLANET FOOTWEAR GmbH
+-------------------------
+Tên hiện tại        : Planet Footwear GmbH
+Tên trước đây       : IDANA Schuhe GmbH
+Số đăng ký          : Amtsgericht Dortmund, HRB 28810
+Địa chỉ             : Zeche-Norm-Straße 25, 44319 Dortmund, Germany
+Vốn điều lệ         : 2.000.000 EUR
+Geschäftsführer     : Tim Piepmeyer
+Quyền đại diện      : Hồ sơ lịch sử được hiển thị ghi “einzelvertretungsberechtigt”
+                      (đại diện độc lập); cần dùng bản trích lục hiện hành để xác
+                      nhận tình trạng ngay tại thời điểm sử dụng.
+Cổ đông trực tiếp   : Planet Footwear Holding GmbH – 100% (Fusionbase)
+Ngành/đối tượng     : Bán buôn giày và hàng xa xỉ; xuất nhập khẩu.
+Liên hệ doanh nghiệp:
+  Email             : info@planet-footwear.com
+  Điện thoại        : +49 (0) 231 700 117-0
+  Website           : https://planet-footwear.com/
+
+ĐÁNH GIÁ
+  [ĐƯỢC GHI NHẬN] Tim Piepmeyer là Geschäftsführer; holding được ghi nhận nắm
+  100% cổ phần theo Fusionbase.
+  [ĐÃ ĐỐI CHIẾU TỪ BẢN GHI LỊCH SỬ] HRB 28810 ghi hợp đồng công ty 19/12/1995,
+  chuyển trụ sở từ Hagen sang Dortmund và các giao dịch sáp nhập 2021.
+  [CẦN HỒ SƠ GỐC] Gesellschafterliste hiện hành và aktueller Registerauszug.
+
+Nguồn: [S06][S07]
+
+3.3. QUAN HỆ VỚI THƯƠNG HIỆU
+----------------------------
+Website Planet Footwear giới thiệu các bộ sưu tập/nhãn hiệu như piece of mind,
+Supersoft, INDIGO, Fior+, Dr. Brinkmann và Jane Klain. Đây là danh mục thương
+mại được doanh nghiệp giới thiệu, không phải danh sách các pháp nhân.
+
+Điểm cần phân biệt:
+- INDIGO Schuhe GmbH là pháp nhân đã sáp nhập; tên INDIGO vẫn có thể tiếp tục
+  xuất hiện như một thương hiệu hoặc nhãn hàng.
+- Việc Dr. Brinkmann xuất hiện trong portfolio không chứng minh Dr. Brinkmann
+  Shoes GmbH thuộc sở hữu của Planet Footwear Holding.
+- Quyền sở hữu nhãn hiệu cần kiểm tra riêng tại cơ sở dữ liệu nhãn hiệu (EUIPO,
+  DPMA hoặc WIPO) nếu mục tiêu nghiên cứu bao gồm quyền sở hữu thương hiệu.
+
+Nguồn giới thiệu thương hiệu: [S01]
+
+===============================================================================
+04. NHÁNH B – PLAN P HOLDING
+===============================================================================
+
+4.1. PLAN P HOLDING GmbH
+------------------------
+Tên pháp nhân       : Plan P Holding GmbH
+Số đăng ký          : Amtsgericht Osnabrück, HRB 217036
+Địa chỉ             : Strubbergskamp 3, 49086 Osnabrück, Germany
+Ngày đăng ký        : 21/12/2021 (Fusionbase/Registercheck)
+Ngày hợp đồng       : 03/12/2021 (Registercheck/Fusionbase)
+Vốn điều lệ         : 25.000 EUR
+Cổ đông             : Tim Piepmeyer – 100% (Fusionbase)
+Geschäftsführer     : Tim Piepmeyer (Fusionbase và Registercheck)
+Mục đích đăng ký    : Quản lý tài sản của mình/đơn vị khác; tham gia doanh nghiệp
+                      trong và ngoài nước; có thể thực hiện chức năng Führungsholding,
+                      quản lý tập trung và điều phối chính sách/hoạch định kinh doanh.
+
+CÁC KHOẢN THAM GIA ĐƯỢC GHI NHẬN
+  - Plan P GmbH: 100% (Fusionbase / Registercheck).
+  - Plan P VV GmbH: 100% (Fusionbase / Registercheck).
+  - Zebra Bar UG (haftungsbeschränkt): 15% (Registercheck).
+
+VẤN ĐỀ DR. FLORIAN BIEHL – MÂU THUẪN DỮ LIỆU
+  - CompanyHouse hiển thị Tim Piepmeyer và Dr. Florian Biehl trong mục Managers;
+    hồ sơ ghi Biehl từ 16/12/2021 và Tim từ 21/12/2021.
+  - Fusionbase chỉ liệt kê Tim Piepmeyer là Geschäftsführer.
+  - Registercheck mô tả một Geschäftsführer và chỉ liệt kê Tim Piepmeyer.
+  - CompanyHouse còn hiển thị một mốc “New registration” ngày 29/03/2022, với
+    điều lệ ngày 11/03/2022 và Tim là Geschäftsführer; trong khi Fusionbase và
+    Registercheck ghi ngày đăng ký ban đầu 21/12/2021. Cần đối chiếu lịch sử HRB
+    để xác định chính xác bản chất các mốc này.
+  - Vì vậy, không thể khẳng định dứt khoát Dr. Biehl còn là Geschäftsführer tại
+    ngày chốt hồ sơ chỉ dựa trên các trang dữ liệu tổng hợp.
+  - Không có bằng chứng trong bộ dữ liệu này để khẳng định Dr. Biehl là cổ đông
+    hoặc chủ sở hữu 50% của Plan P Holding.
+
+KẾT LUẬN TẠM THỜI
+  Tim Piepmeyer là người quản lý được các nguồn Fusionbase và Registercheck
+  cùng ghi nhận. CompanyHouse tạo ra một xung đột cần giải quyết bằng bản
+  aktueller Registerauszug của HRB 217036 và lịch sử các lần đăng ký.
+
+Nguồn: [S08][S09][S10]
+
+4.2. PLAN P GmbH
+----------------
+Tên pháp nhân       : Plan P GmbH
+Số đăng ký          : Amtsgericht Osnabrück, HRB 217063
+Địa chỉ             : Strubbergskamp 3, 49086 Osnabrück, Germany
+Ngày đăng ký        : 27/12/2021
+Vốn điều lệ         : 25.000 EUR (OpenRegister/Fusionbase)
+Geschäftsführer     : Tim Piepmeyer, được ghi nhận từ 27/12/2021
+Cổ đông trực tiếp   : Plan P Holding GmbH – 100% (Fusionbase)
+Đối tượng hoạt động : Mua, phát triển, xây mới, cải tạo, sửa chữa, nâng cấp và bán
+                      bất động sản; nắm giữ/quản lý tài sản, theo mô tả đăng ký.
+
+ĐÁNH GIÁ
+  [ĐƯỢC GHI NHẬN] Chuỗi sở hữu và người quản lý từ Fusionbase/OpenRegister.
+  [CẦN HỒ SƠ GỐC] Tải Gesellschafterliste mới nhất và aktueller Registerauszug.
+
+Nguồn: [S11][S14]
+
+4.3. PLAN P VV GmbH
+-------------------
+Tên pháp nhân       : Plan P VV GmbH
+Số đăng ký          : Amtsgericht Osnabrück, HRB 217079
+Địa chỉ             : Strubbergskamp 3, 49086 Osnabrück, Germany
+Ngày đăng ký        : 28/12/2021
+Vốn điều lệ         : 25.000 EUR (Fusionbase)
+Geschäftsführer     : Tim Piepmeyer, được ghi nhận từ 28/12/2021
+Cổ đông trực tiếp   : Plan P Holding GmbH – 100% (Fusionbase)
+Đối tượng hoạt động : Mua và quản lý tài sản, đặc biệt là nắm giữ/quản lý bất động
+                      sản, nhân danh và cho tài khoản của chính công ty.
+
+ĐÁNH GIÁ
+  [ĐƯỢC GHI NHẬN] Chuỗi sở hữu và người quản lý được Fusionbase hiển thị.
+  [CẦN HỒ SƠ GỐC] Xác nhận bằng danh sách cổ đông hiện hành.
+
+Nguồn: [S12]
+
+4.4. ZEBRA BAR UG (haftungsbeschränkt)
+--------------------------------------
+Tên pháp nhân       : Zebra Bar UG (haftungsbeschränkt)
+Số đăng ký          : Amtsgericht Osnabrück, HRB 219948
+Quan hệ được ghi nhận: Plan P Holding GmbH có khoản tham gia 15% theo Registercheck.
+Cổ đông còn lại     : Chưa xác minh.
+Geschäftsführer     : Chưa xác minh trong bộ nguồn hiện tại.
+Lĩnh vực            : Chưa đưa ra kết luận khi chưa xem đối tượng kinh doanh và
+                      tài liệu đăng ký gốc.
+
+ĐÁNH GIÁ
+  [ĐƯỢC GHI NHẬN – NGUỒN THỨ CẤP] Khoản tham gia 15%.
+  [CHƯA XÁC MINH] Danh sách cổ đông, quyền biểu quyết, các cổ đông còn lại,
+  người quản lý và bản chất hoạt động.
+
+Nguồn: [S09]
+
+===============================================================================
+05. PHÁP NHÂN DR. BRINKMANN SHOES GmbH
+===============================================================================
+
+Tên pháp nhân       : Dr. Brinkmann Shoes GmbH
+Số đăng ký          : Amtsgericht Dortmund, HRB 38547
+Trạng thái          : Active theo trang tra cứu được mở khi nghiên cứu
+Ngày đăng ký        : 29/06/2026
+Địa chỉ             : Zeche-Norm-Straße 25, 44319 Dortmund, Germany
+Vốn điều lệ         : 25.000 EUR
+Geschäftsführer     : Tim Piepmeyer
+Quyền đại diện      : Nguồn tra cứu đăng ký tổng hợp ghi quyền đại diện độc lập.
+Đối tượng kinh doanh: Phát triển, thiết kế, phân phối và kinh doanh online/offline
+                      hàng hóa mang thương hiệu Dr. Brinkmann; có thể tham gia hoặc
+                      quản lý doanh nghiệp cùng/ngành tương tự theo mô tả đăng ký.
+
+CỔ ĐÔNG VÀ QUAN HỆ SỞ HỮU
+  - Trang tra cứu cho biết có tài liệu Gesellschafterliste nộp ngày 29/06/2026.
+  - Nội dung danh sách cổ đông chưa được đọc/đối chiếu trong bộ nguồn hiện tại.
+  - Chưa xác minh Planet Footwear GmbH hoặc Planet Footwear Holding GmbH là cổ đông.
+  - Chưa xác minh Tim Piepmeyer có sở hữu trực tiếp cổ phần của pháp nhân này hay không.
+
+KẾT LUẬN
+  Tim Piepmeyer là Geschäftsführer được ghi nhận. Không đưa Dr. Brinkmann Shoes
+  GmbH vào chuỗi sở hữu Planet Footwear cho đến khi có Gesellschafterliste hoặc
+  tài liệu cổ đông tương đương.
+
+Nguồn: [S13]
+
+===============================================================================
+06. LỊCH SỬ PHÁP NHÂN VÀ CÁC GIAO DỊCH SÁP NHẬP
+===============================================================================
+
+6.1. DÒNG THỜI GIAN PHÁP NHÂN PLANET FOOTWEAR
+--------------------------------------------
+19/12/1995
+  Hợp đồng công ty (Gesellschaftsvertrag) của IDANA Schuhe GmbH được ghi ngày
+  19/12/1995 trong hồ sơ HRB 28810.
+
+29/11/2016
+  Đại hội cổ đông quyết định chuyển trụ sở từ Hagen (trước đây HRB 3308 tại
+  Amtsgericht Hagen) sang Dortmund.
+
+02/01/2017
+  Hồ sơ hiện tại tại Dortmund HRB 28810 ghi nhận việc chuyển đăng ký/trụ sở.
+  Tên pháp nhân khi đó là IDANA Schuhe GmbH.
+
+08/02/2018
+  Hồ sơ lịch sử có ghi chú hiệu chỉnh liên quan đến thông tin Geschäftsführer
+  Tim Piepmeyer; đây là ghi chú hiệu chỉnh đăng ký, không nên diễn giải thành
+  ngày bắt đầu giữ chức nếu không kiểm tra toàn văn hồ sơ trước đó.
+
+14/01/2021
+  IDANA Schuhe GmbH được ghi nhận là pháp nhân nhận sáp nhập INDIGO Schuhe GmbH,
+  Amtsgericht Dortmund HRB 28807.
+
+18–19/01/2021
+  IDANA Schuhe GmbH được ghi nhận nhận sáp nhập IMAGO Schuhe & Accessoires GmbH,
+  Amtsgericht Dortmund HRB 28809. Ngày 19/01/2021 có ghi chú hiệu chỉnh cho lần
+  đăng ký 18/01/2021.
+
+01/12/2021
+  Prokura của Andreas Pfeiffer được ghi nhận chấm dứt trong lịch sử HRB 28810.
+
+28/02/2022
+  Đối tượng hoạt động được sửa thành bán buôn giày và hàng xa xỉ, xuất nhập khẩu.
+
+13/07/2023
+  Đổi tên IDANA Schuhe GmbH thành Planet Footwear GmbH.
+
+12/10/2023
+  Có ghi nhận sửa đổi và thay thế toàn bộ điều lệ; thay đổi liên quan đến tên/trụ
+  sở và quản lý/đại diện.
+
+Nguồn: [S07]
+
+6.2. CÁC PHÁP NHÂN LỊCH SỬ
+-------------------------
+INDIGO Schuhe GmbH
+  - Số đăng ký: Amtsgericht Dortmund HRB 28807.
+  - Được ghi nhận sáp nhập vào IDANA Schuhe GmbH vào ngày 14/01/2021.
+  - Việc pháp nhân bị sáp nhập không chứng minh thương hiệu INDIGO đã bị chấm dứt.
+
+IMAGO Schuhe & Accessoires GmbH
+  - Số đăng ký: Amtsgericht Dortmund HRB 28809.
+  - Được ghi nhận sáp nhập vào IDANA Schuhe GmbH trong tháng 01/2021;
+    bản ghi lịch sử có ngày 18/01/2021 và hiệu chỉnh ngày 19/01/2021.
+
+Impuls Schuhe GmbH
+  - Số đăng ký: Amtsgericht Dortmund HRB 28811.
+  - Trang tra cứu hiện ghi pháp nhân đã bị xóa; thành lập/ghi nhận năm 2017.
+  - Dữ liệu lịch sử trước đây cho thấy Tim Piepmeyer từng được ghi nhận là
+    Liquidator trong năm 2021. Chưa xác lập được quan hệ sở hữu với IDANA hoặc
+    Planet Footwear Holding.
+  - Không đưa vào sơ đồ các công ty con hiện tại.
+
+LƯU Ý
+  Sáp nhập là sự kiện pháp lý cụ thể: pháp nhân nhận sáp nhập tiếp tục tồn tại,
+  pháp nhân bị sáp nhập thường bị xóa. Không được mô tả các pháp nhân đã sáp nhập
+  như công ty con đang hoạt động.
+
+Nguồn: [S07][S15][S16][S17]
+
+6.3. LỊCH SỬ THƯƠNG MẠI – MỐC 1978
+---------------------------------
+Trang IDANA Group tự giới thiệu Planet Footwear là đối tác của ngành giày dép
+quốc tế từ năm 1978. Đây là tuyên bố lịch sử thương mại do doanh nghiệp công bố.
+Nó không đồng nghĩa pháp nhân IDANA Schuhe GmbH/Planet Footwear GmbH đã được
+đăng ký từ năm 1978. Hồ sơ hợp đồng công ty được trích dẫn ghi ngày 19/12/1995.
+
+Nguồn: [S02][S07]
+
+===============================================================================
+07. HIỆN DIỆN QUỐC TẾ VÀ DẤU CHÂN VẬN HÀNH
+===============================================================================
+
+7.1. ĐỨC – PLANET FOOTWEAR GmbH
+-------------------------------
+Địa điểm      : Zeche-Norm-Straße 25, 44319 Dortmund, Germany
+Pháp nhân     : Planet Footwear GmbH, HRB 28810
+Vai trò       : Trụ sở/pháp nhân Đức được website công bố.
+Email         : info@planet-footwear.com
+Điện thoại    : +49 (0) 231 700 117-0
+Trạng thái    : [ĐƯỢC GHI NHẬN] Có pháp nhân và số HRB tại Đức.
+
+7.2. HONG KONG – PLANET FOOTWEAR INTERNATIONAL LTD.
+--------------------------------------------------
+Tên website công bố : Planet Footwear International Ltd.
+Địa điểm            : 15/F OTB Building, 160 Gloucester Road, Hong Kong.
+Trạng thái          : [DOANH NGHIỆP CÔNG BỐ]
+Chưa xác minh       : Company Number, directors, shareholders, ownership chain,
+                      mối quan hệ trực tiếp với Planet Footwear GmbH.
+
+7.3. DONGGUAN, TRUNG QUỐC – PLANET FOOTWEAR DONGGUAN LTD.
+---------------------------------------------------------
+Tên website công bố : Planet Footwear Dongguan Ltd.
+Địa điểm            : Room 901, No. 425 Houjie Section, Guantai Road,
+                      Houjie Town, Dongguan City, Guangdong, China.
+Điện thoại công bố  : +86 (0)769-89989546 (trang website hiện hành có thể thay đổi).
+Trạng thái          : [DOANH NGHIỆP CÔNG BỐ]
+Chưa xác minh       : Tên pháp lý tiếng Trung, Unified Social Credit Code, giấy phép
+                      kinh doanh, legal representative, cổ đông và công ty mẹ.
+
+7.4. VIỆT NAM – ĐỊA ĐIỂM TP. HỒ CHÍ MINH
+---------------------------------------
+Tên hiển thị hiện tại trên website: Planet Footwear International Ltd.
+Địa chỉ website công bố:
+  PBS Building, tầng 3, phòng 302,
+  số 6–6A đường D52, phường 12, quận Tân Bình,
+  Thành phố Hồ Chí Minh, Việt Nam.
+
+Trang IDANA Group trước đây ghi rõ địa điểm này là “Representative Office”.
+Website Planet Footwear hiện tại hiển thị tên “Planet Footwear International Ltd.”
+cho địa chỉ tại Việt Nam. Chưa có giấy phép văn phòng đại diện, mã số đăng ký,
+người đứng đầu hoặc hồ sơ pháp nhân nước ngoài tương ứng trong bộ dữ liệu.
+
+CÁCH DIỄN GIẢI AN TOÀN
+  Có thể nói doanh nghiệp công bố địa điểm/văn phòng tại Việt Nam. Không nên gọi
+  địa điểm này là một công ty con Việt Nam độc lập, cũng không nên khẳng định
+  đó chắc chắn là chi nhánh của pháp nhân Hong Kong nếu chưa có hồ sơ xác nhận.
+
+Nguồn: [S01][S02]
+
+7.5. KẾT LUẬN VỀ QUỐC TẾ HÓA
+----------------------------
+Website cho thấy footprint thương mại/vận hành tại Đức, Hong Kong, Trung Quốc
+và Việt Nam. Điều này phản ánh phạm vi hiện diện mà doanh nghiệp công bố, nhưng
+chưa đủ để dựng một sơ đồ sở hữu đa quốc gia. Muốn xác định từng công ty con
+phải có tên pháp lý đầy đủ, số đăng ký địa phương, cổ đông, giám đốc và công ty
+mẹ của từng pháp nhân.
+
+===============================================================================
+08. NHÂN SỰ QUẢN TRỊ VÀ ĐẦU MỐI THƯƠNG MẠI
+===============================================================================
+
+8.1. TIM PIEPMEYER
+-----------------
+Vai trò được ghi nhận trong các nguồn đã tra cứu:
+  - Geschäftsführer – Planet Footwear GmbH.
+  - Geschäftsführer – Planet Footwear Holding GmbH.
+  - Geschäftsführer – Plan P Holding GmbH.
+  - Geschäftsführer – Plan P GmbH.
+  - Geschäftsführer – Plan P VV GmbH.
+  - Geschäftsführer – Dr. Brinkmann Shoes GmbH (nguồn tra cứu đăng ký thứ cấp).
+  - International Sales contact trên website Planet Footwear.
+
+Sở hữu được Fusionbase ghi nhận:
+  - 100% Planet Footwear Holding GmbH.
+  - 100% Plan P Holding GmbH.
+
+Lưu ý: Chức danh Geschäftsführer có giá trị về quản trị/đại diện công ty; các tỷ lệ
+sở hữu ở trên là dữ liệu cổ đông được nền tảng Fusionbase tổng hợp. Cần kiểm tra
+Gesellschafterliste gốc để đưa ra kết luận pháp lý cuối cùng.
+
+8.2. DR. FLORIAN BIEHL
+----------------------
+  - CompanyHouse hiển thị Dr. Florian Biehl trong mục Managers của Plan P Holding
+    GmbH, với thời điểm bắt đầu 16/12/2021.
+  - Fusionbase và Registercheck chỉ hiển thị Tim Piepmeyer trong vai trò quản lý.
+  - Không có bằng chứng đã kiểm tra cho thấy Dr. Biehl là cổ đông.
+  - Trạng thái quản lý hiện tại: [MÂU THUẪN – CẦN TRÍCH LỤC GỐC].
+
+8.3. SALES CONTACTS – WEBSITE PLANET FOOTWEAR
+---------------------------------------------
+Ulrich Fritzemeier
+  Khu vực công bố: Northern Germany.
+  Email: uf@planet-footwear.com.
+
+Mirko Schopp
+  Khu vực công bố: Central Germany.
+  Email: ms@planet-footwear.com.
+
+Michael Zellmer
+  Khu vực công bố: Southern Germany & Austria.
+  Email: mz@planet-footwear.com.
+
+Tim Piepmeyer
+  Phạm vi công bố: International.
+  Email: tp@planet-footwear.com.
+
+Đây là các đầu mối sales/đối tác thương mại do website công bố. Không có căn cứ
+từ trang sales để gọi Ulrich Fritzemeier, Mirko Schopp hoặc Michael Zellmer là
+CEO, Geschäftsführer hoặc cổ đông của một pháp nhân.
+
+Nguồn: [S01]
+
+8.4. NHÂN SỰ LỊCH SỬ / KHÔNG PHẢI BAN ĐIỀU HÀNH HIỆN TẠI ĐÃ XÁC MINH
+------------------------------------------------------------------
+Andreas Pfeiffer
+  Từng được ghi nhận có Einzelprokura tại IDANA Schuhe GmbH. Lịch sử HRB 28810
+  ghi Prokura chấm dứt ngày 01/12/2021. Không xếp vào danh sách quản lý hiện tại.
+
+Tim Piepmeyer – vai trò thanh lý lịch sử
+  Được nguồn tra cứu doanh nghiệp ghi nhận từng là Liquidator của Impuls Schuhe
+  GmbH trong lịch sử năm 2021. Đây là vai trò lịch sử, không phải vị trí quản lý
+  hiện tại trong hệ thống Planet Footwear.
+
+8.5. CÁC CHỨC DANH CHƯA XÁC ĐỊNH
+--------------------------------
+Trong phạm vi nguồn công khai đã rà soát, chưa xây dựng được danh sách xác nhận
+cho các chức danh sau trên toàn mạng lưới:
+  - CFO / Finance Director.
+  - COO / Operations Director.
+  - CMO / Marketing Director.
+  - Head of Supply Chain / Procurement.
+  - Managing Director / legal representative của từng pháp nhân Hong Kong,
+    Dongguan và Việt Nam.
+
+Không suy diễn chức danh từ chức năng công việc hoặc địa điểm văn phòng.
+
+===============================================================================
+09. BẢN ĐỒ TỔNG THỂ VÀ HỆ SƠ ĐỒ PHÂN NHÁNH ĐA LỚP
+===============================================================================
+
+MỤC TIÊU THIẾT KẾ
+-----------------
+Phần này không ép toàn bộ doanh nghiệp vào một cây mẹ–con duy nhất. Thay vào đó,
+phân tách các mối quan hệ theo đúng bản chất:
+
+  (A) SỞ HỮU       : ai nắm vốn của pháp nhân nào;
+  (B) ĐIỀU HÀNH    : ai là Geschäftsführer của pháp nhân nào;
+  (C) VẬN HÀNH     : cơ sở/địa điểm quốc tế được doanh nghiệp công bố;
+  (D) THƯƠNG HIỆU  : nhãn hàng/danh mục thương mại;
+  (E) LỊCH SỬ      : pháp nhân tiền nhiệm, pháp nhân nhận sáp nhập, pháp nhân đã xóa;
+  (F) LIÊN HỆ MỞ   : pháp nhân có liên hệ quản trị nhưng chưa định vị được sở hữu.
+
+QUY TẮC KHÔNG ĐƯỢC VI PHẠM
+--------------------------
+1. Đường nối sở hữu chỉ dùng khi nguồn ghi nhận tỷ lệ vốn hoặc có hồ sơ cổ đông.
+2. Đường nối điều hành chỉ thể hiện chức vụ; tuyệt đối không hàm ý sở hữu.
+3. Địa điểm quốc tế không tự động được coi là công ty con.
+4. Thương hiệu không tự động được coi là pháp nhân.
+5. Pháp nhân đã sáp nhập/xóa không được đưa vào danh sách công ty con hiện tại.
+6. Tất cả tỷ lệ trong sơ đồ dưới đây là dữ liệu nền tảng thứ cấp, trừ khi ghi rõ
+   đã đối chiếu hồ sơ gốc. Cần lấy Gesellschafterliste hiện hành để kết luận pháp lý.
+
+-------------------------------------------------------------------------------
+9.1. BẢN ĐỒ TỔNG THỂ – TOÀN BỘ PHẠM VI NGHIÊN CỨU
+-------------------------------------------------------------------------------
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃              PLANET FOOTWEAR / IDANA – CORPORATE ECOSYSTEM MAP               ┃
+┃       BẢN ĐỒ TỔNG THỂ: PHÁP NHÂN · SỞ HỮU · ĐIỀU HÀNH · VẬN HÀNH            ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+[PHẠM VI NGHIÊN CỨU – KHÔNG PHẢI MỘT CÔNG TY MẸ PHÁP LÝ ĐÃ XÁC MINH]
+│
+├── A. OWNERSHIP & LEGAL ENTITIES · CẤU TRÚC SỞ HỮU
+│   │
+│   ├── A1. PLANET FOOTWEAR BRANCH
+│   │   └── Planet Footwear Holding GmbH · HRB 217501 · Osnabrück
+│   │       ├── Cổ đông được ghi nhận : Tim Piepmeyer · 100%
+│   │       ├── Chức vụ được ghi nhận : Tim Piepmeyer · Geschäftsführer
+│   │       └── 100% → Planet Footwear GmbH · HRB 28810 · Dortmund
+│   │           ├── Tên trước đây : IDANA Schuhe GmbH
+│   │           ├── Vốn điều lệ   : 2.000.000 EUR
+│   │           ├── Geschäftsführer: Tim Piepmeyer
+│   │           └── Trụ sở       : Zeche-Norm-Straße 25, Dortmund
+│   │
+│   └── A2. PLAN P BRANCH
+│       └── Plan P Holding GmbH · HRB 217036 · Osnabrück
+│           ├── Cổ đông được ghi nhận : Tim Piepmeyer · 100%
+│           ├── Geschäftsführer được ghi nhận : Tim Piepmeyer
+│           ├── 100% → Plan P GmbH · HRB 217063
+│           │   ├── Geschäftsführer được ghi nhận : Tim Piepmeyer
+│           │   └── Hoạt động đăng ký : bất động sản / tài sản
+│           ├── 100% → Plan P VV GmbH · HRB 217079
+│           │   ├── Geschäftsführer được ghi nhận : Tim Piepmeyer
+│           │   └── Hoạt động đăng ký : nắm giữ / quản lý tài sản
+│           └── 15%  → Zebra Bar UG · HRB 219948
+│               └── Cổ đông khác / Geschäftsführer: chưa xác minh
+│
+├── B. CORPORATE GOVERNANCE · QUẢN TRỊ PHÁP NHÂN
+│   ├── Tim Piepmeyer
+│   │   ├── Geschäftsführer tại các pháp nhân thuộc nhánh Planet Footwear
+│   │   ├── Geschäftsführer tại các pháp nhân thuộc nhánh Plan P
+│   │   └── Geschäftsführer được ghi nhận tại Dr. Brinkmann Shoes GmbH
+│   ├── Dr. Florian Biehl
+│   │   └── Plan P Holding GmbH · vai trò quản lý đang mâu thuẫn giữa nguồn
+│   └── Sales Management · đầu mối thương mại, không phải cây CEO
+│       ├── Tim Piepmeyer       · International Sales
+│       ├── Ulrich Fritzemeier  · Northern Germany
+│       ├── Mirko Schopp        · Central Germany
+│       └── Michael Zellmer    · Southern Germany & Austria
+│
+├── C. INTERNATIONAL FOOTPRINT · HIỆN DIỆN ĐỊA LÝ
+│   ├── Đức          · Dortmund · Planet Footwear GmbH · HRB 28810
+│   ├── Hong Kong    · Planet Footwear International Ltd. · tên/địa chỉ công bố
+│   ├── Dongguan     · Planet Footwear Dongguan Ltd. · tên/địa chỉ công bố
+│   └── Việt Nam     · TP.HCM · địa điểm công bố; mô tả pháp lý cần làm rõ
+│
+├── D. BRAND PORTFOLIO · DANH MỤC THƯƠNG HIỆU
+│   ├── piece of mind
+│   ├── Supersoft
+│   ├── INDIGO
+│   ├── Fior+
+│   ├── Dr. Brinkmann
+│   └── Jane Klain
+│
+├── E. CORPORATE LINEAGE · LỊCH SỬ PHÁP NHÂN
+│   ├── IDANA Schuhe GmbH · hợp đồng công ty 19/12/1995 · HRB 28810
+│   ├── 2021 · nhận sáp nhập INDIGO Schuhe GmbH · HRB 28807
+│   ├── 2021 · nhận sáp nhập IMAGO Schuhe & Accessoires GmbH · HRB 28809
+│   ├── 13/07/2023 · đổi tên IDANA thành Planet Footwear GmbH
+│   └── Impuls Schuhe GmbH · HRB 28811 · pháp nhân lịch sử đã bị xóa
+│
+└── F. UNPLACED / OPEN OWNERSHIP · CÁC NHÁNH CHƯA RÕ SỞ HỮU
+    ├── Dr. Brinkmann Shoes GmbH · HRB 38547
+    │   ├── Tim Piepmeyer : Geschäftsführer được ghi nhận
+    │   └── Cổ đông / công ty mẹ : chưa xác minh
+    ├── Planet Footwear International Ltd. · Hong Kong
+    │   └── Company Number / directors / shareholders / parent: chưa xác minh
+    └── Planet Footwear Dongguan Ltd. · Dongguan, Trung Quốc
+        └── Pháp nhân địa phương / shareholders / legal representative: chưa xác minh
+
+GHI CHÚ CẤU TRÚC
+----------------
+Đây là bản đồ phạm vi nghiên cứu, KHÔNG phải sơ đồ sở hữu hợp nhất. Sáu nhánh trên
+được phân loại theo bản chất quan hệ; không có nghĩa các nhánh đều là công ty con
+của một công ty mẹ duy nhất.
+
+-------------------------------------------------------------------------------
+9.2. CÂY SỞ HỮU – HAI CHUỖI ĐƯỢC NỀN TẢNG GHI NHẬN
+-------------------------------------------------------------------------------
+
+TIM PIEPMEYER
+├── [SỞ HỮU ĐƯỢC GHI NHẬN: 100%] PLANET FOOTWEAR HOLDING GmbH
+│   ├── Đăng ký       : Amtsgericht Osnabrück · HRB 217501
+│   ├── Vốn điều lệ   : 25.000 EUR (Fusionbase)
+│   ├── Geschäftsführer: Tim Piepmeyer
+│   └── [SỞ HỮU ĐƯỢC GHI NHẬN: 100%] PLANET FOOTWEAR GmbH
+│       ├── Đăng ký       : Amtsgericht Dortmund · HRB 28810
+│       ├── Địa chỉ       : Zeche-Norm-Straße 25, Dortmund
+│       ├── Vốn điều lệ   : 2.000.000 EUR
+│       ├── Geschäftsführer: Tim Piepmeyer
+│       └── Tên trước đây : IDANA Schuhe GmbH
+│
+└── [SỞ HỮU ĐƯỢC GHI NHẬN: 100%] PLAN P HOLDING GmbH
+    ├── Đăng ký       : Amtsgericht Osnabrück · HRB 217036
+    ├── Vốn điều lệ   : 25.000 EUR
+    ├── Geschäftsführer được ghi nhận: Tim Piepmeyer
+    │
+    ├── [SỞ HỮU ĐƯỢC GHI NHẬN: 100%] PLAN P GmbH
+    │   ├── Đăng ký       : HRB 217063 · Osnabrück
+    │   ├── Geschäftsführer: Tim Piepmeyer
+    │   └── Đối tượng đăng ký: bất động sản / tài sản
+    │
+    ├── [SỞ HỮU ĐƯỢC GHI NHẬN: 100%] PLAN P VV GmbH
+    │   ├── Đăng ký       : HRB 217079 · Osnabrück
+    │   ├── Geschäftsführer: Tim Piepmeyer
+    │   └── Đối tượng đăng ký: nắm giữ / quản lý tài sản
+    │
+    └── [KHOẢN THAM GIA ĐƯỢC GHI NHẬN: 15%] ZEBRA BAR UG
+        ├── Đăng ký       : HRB 219948 · Osnabrück
+        ├── Cổ đông còn lại: chưa xác minh
+        └── Geschäftsführer: chưa xác minh
+
+PHÁP NHÂN CHƯA ĐƯỢC GẮN VÀO CHUỖI SỞ HỮU
+└── Dr. Brinkmann Shoes GmbH · HRB 38547 · Dortmund
+    ├── Geschäftsführer: Tim Piepmeyer được ghi nhận
+    ├── Cổ đông trực tiếp: chưa xác minh
+    └── Công ty mẹ      : chưa xác minh
+
+CHÚ THÍCH SỞ HỮU
+  • Tỷ lệ 100% tại hai holding và các pháp nhân cấp dưới do Fusionbase ghi nhận.
+  • Tỷ lệ 15% tại Zebra Bar UG do Registercheck ghi nhận.
+  • Chưa có toàn bộ Gesellschafterliste hiện hành trong bộ hồ sơ này.
+  • Hai holding là hai nhánh song song; không có bằng chứng holding này sở hữu
+    holding còn lại.
+  • Dr. Brinkmann Shoes GmbH không được nối vào hai nhánh trên khi chưa xác minh
+    cổ đông và chuỗi sở hữu.
+
+-------------------------------------------------------------------------------
+9.3. CÂY QUẢN TRỊ – NGƯỜI ĐIỀU HÀNH / GESCHÄFTSFÜHRER
+-------------------------------------------------------------------------------
+
+TIM PIEPMEYER
+└── Geschäftsführer · các pháp nhân được nguồn tra cứu ghi nhận
+    │
+    ├── A. NHÁNH PLANET FOOTWEAR
+    │   ├── Planet Footwear Holding GmbH · HRB 217501
+    │   └── Planet Footwear GmbH · HRB 28810
+    │
+    ├── B. NHÁNH PLAN P
+    │   ├── Plan P Holding GmbH · HRB 217036
+    │   ├── Plan P GmbH · HRB 217063
+    │   └── Plan P VV GmbH · HRB 217079
+    │
+    └── C. PHÁP NHÂN LIÊN QUAN
+        └── Dr. Brinkmann Shoes GmbH · HRB 38547
+            └── Chức vụ được ghi nhận; quan hệ sở hữu chưa xác minh
+
+TÌNH TRẠNG DR. FLORIAN BIEHL – MÂU THUẪN NGUỒN
+  ├── CompanyHouse
+  │   └── Hiển thị Dr. Florian Biehl trong mục Managers của Plan P Holding GmbH.
+  ├── Fusionbase / Registercheck
+  │   └── Dữ liệu quản lý được cung cấp chỉ hiển thị Tim Piepmeyer.
+  └── KẾT LUẬN
+      └── Chưa xác nhận vai trò hiện tại của Dr. Biehl từ HRB gốc.
+
+PHÂN BIỆT CHỨC VỤ VÀ QUYỀN SỞ HỮU
+  Geschäftsführer là người quản lý/đại diện pháp nhân theo hồ sơ đăng ký. Chức
+  vụ này không tự chứng minh người đó sở hữu cổ phần hay kiểm soát toàn bộ vốn.
+
+-------------------------------------------------------------------------------
+9.4. CÂY HIỆN DIỆN QUỐC TẾ – ĐỊA ĐIỂM DO DOANH NGHIỆP CÔNG BỐ
+-------------------------------------------------------------------------------
+
+PLANET FOOTWEAR – INTERNATIONAL FOOTPRINT
+└── Các địa điểm do doanh nghiệp công bố
+    ├── ĐỨC · DORTMUND
+    │   ├── Địa chỉ : Zeche-Norm-Straße 25, 44319 Dortmund
+    │   ├── Pháp nhân: Planet Footwear GmbH
+    │   └── Đăng ký : Amtsgericht Dortmund · HRB 28810
+    │
+    ├── HONG KONG
+    │   ├── Tên công bố : Planet Footwear International Ltd.
+    │   └── Địa chỉ      : 15/F OTB Building, 160 Gloucester Road
+    │
+    ├── TRUNG QUỐC · DONGGUAN
+    │   ├── Tên công bố : Planet Footwear Dongguan Ltd.
+    │   └── Địa chỉ      : Room 901, No. 425 Houjie Section, Guantai Road,
+    │                      Houjie Town, Dongguan City, Guangdong
+    │
+    └── VIỆT NAM · TP. HỒ CHÍ MINH
+        ├── Tên đang hiển thị trên website : Planet Footwear International Ltd.
+        ├── Địa chỉ                         : PBS Building, tầng 3, phòng 302,
+        │                                     số 6–6A đường D52, Tân Bình
+        └── Mô tả trước đây                : Representative Office trên IDANA Group
+
+CẤP ĐỘ XÁC MINH
+  ĐỨC       : Có pháp nhân HRB 28810.
+  HONG KONG  : Có tên/địa chỉ do website công bố; thiếu Company Number và cổ đông.
+  DONGGUAN   : Có tên/địa chỉ do website công bố; thiếu tên pháp lý Trung Quốc,
+               Unified Social Credit Code, legal representative và cổ đông.
+  VIỆT NAM  : Có địa chỉ công bố; cách mô tả giữa website hiện tại và IDANA Group
+               trước đây khác nhau; thiếu giấy phép/đăng ký và người đứng đầu.
+
+KHÔNG ĐƯỢC SUY DIỄN
+  Không nối ba địa điểm ngoài Đức vào Planet Footwear GmbH bằng đường sở hữu
+  cho đến khi xác định được pháp nhân đăng ký tại từng lãnh thổ và cổ đông của nó.
+
+-------------------------------------------------------------------------------
+9.5. CÂY LỊCH SỬ PHÁP NHÂN – LINEAGE CỦA IDANA / PLANET FOOTWEAR
+-------------------------------------------------------------------------------
+
+NGUỒN GỐC VÀ DÒNG PHÁP NHÂN
+└── Planet Footwear / IDANA – lịch sử thương mại
+    ├── 1978 · mốc lịch sử hoạt động do doanh nghiệp tự công bố
+    │
+    └── IDANA Schuhe GmbH
+        ├── Hợp đồng công ty : 19/12/1995
+        ├── Mã pháp nhân     : HRB 28810
+        ├── 02/01/2017       : chuyển đăng ký/trụ sở Hagen → Dortmund
+        │
+        ├── SỰ KIỆN SÁP NHẬP NĂM 2021
+        │   ├── INDIGO Schuhe GmbH
+        │   │   ├── HRB 28807
+        │   │   └── Sáp nhập vào IDANA ngày 14/01/2021
+        │   │
+        │   └── IMAGO Schuhe & Accessoires GmbH
+        │       ├── HRB 28809
+        │       └── Sáp nhập vào IDANA trong tháng 01/2021
+        │
+        └── 13/07/2023 · đổi tên pháp nhân
+            └── PLANET FOOTWEAR GmbH
+                ├── HRB 28810 · Dortmund
+                └── Pháp nhân hiện tại
+
+  NHÁNH LỊCH SỬ RIÊNG (KHÔNG GỘP VÀO CÂY CÔNG TY CON HIỆN TẠI)
+  └── Impuls Schuhe GmbH [HRB 28811]
+      ├── Pháp nhân lịch sử; nguồn tra cứu ghi đã bị xóa.
+      ├── Tim Piepmeyer từng được ghi nhận là Liquidator trong năm 2021.
+      └── Quan hệ sở hữu với IDANA / Planet Footwear: chưa xác định.
+
+GIẢI THÍCH
+  • Mốc 1978 là lịch sử hoạt động do doanh nghiệp tự công bố, không phải ngày
+    đăng ký của pháp nhân hiện tại.
+  • IDANA Schuhe GmbH là tiền thân pháp nhân; năm 2023 đổi tên thành Planet
+    Footwear GmbH, giữ HRB 28810.
+  • INDIGO và IMAGO được thể hiện là pháp nhân đã sáp nhập, không phải công ty
+    con đang hoạt động trong sơ đồ hiện tại.
+
+-------------------------------------------------------------------------------
+9.6. CÂY THƯƠNG HIỆU / PORTFOLIO – KHÔNG ĐỒNG NHẤT VỚI PHÁP NHÂN
+-------------------------------------------------------------------------------
+
+PLANET FOOTWEAR – COMMERCIAL PORTFOLIO
+└── Các nhãn hàng / thương hiệu được website giới thiệu
+    ├── piece of mind
+    ├── Supersoft
+    ├── INDIGO
+    ├── Fior+
+    ├── Dr. Brinkmann
+    └── Jane Klain
+
+PHÂN BIỆT QUAN TRỌNG
+  • “INDIGO Schuhe GmbH” là pháp nhân lịch sử đã sáp nhập.
+  • “INDIGO” trong portfolio là tên thương hiệu/nhãn hàng được giới thiệu.
+  • “Dr. Brinkmann” trong portfolio là tên thương hiệu được giới thiệu.
+  • “Dr. Brinkmann Shoes GmbH” là một pháp nhân HRB 38547 đăng ký năm 2026.
+  • Chưa có dữ liệu đủ để khẳng định quyền sở hữu nhãn hiệu hoặc pháp nhân mới
+    Dr. Brinkmann thuộc Planet Footwear Holding.
+
+-------------------------------------------------------------------------------
+9.7. CÂY SALES MANAGEMENT – PHÂN VÙNG THƯƠNG MẠI
+-------------------------------------------------------------------------------
+
+PLANET FOOTWEAR – SALES CONTACTS
+└── Các đầu mối sales theo phạm vi/khu vực công bố
+    ├── Tim Piepmeyer
+    │   └── International Sales
+    ├── Ulrich Fritzemeier
+    │   └── Northern Germany
+    ├── Mirko Schopp
+    │   └── Central Germany
+    └── Michael Zellmer
+        └── Southern Germany & Austria
+
+GHI CHÚ
+  Đây là tuyến liên hệ bán hàng theo website, không phải sơ đồ cấp bậc nhân sự,
+  không chứng minh quan hệ báo cáo nội bộ và không phải danh sách CEO pháp nhân.
+
+-------------------------------------------------------------------------------
+9.8. CÂY PHÁP NHÂN LIÊN QUAN NHƯNG CHƯA ĐỊNH VỊ ĐƯỢC QUYỀN SỞ HỮU
+-------------------------------------------------------------------------------
+
+UNPLACED / OWNERSHIP NOT YET VERIFIED
+└── Các pháp nhân/đơn vị chưa được định vị trong chuỗi sở hữu
+    │
+    ├── Dr. Brinkmann Shoes GmbH · HRB 38547 · Dortmund
+    │   ├── Geschäftsführer : Tim Piepmeyer được ghi nhận
+    │   ├── Cổ đông trực tiếp : chưa xác minh
+    │   └── Công ty mẹ        : chưa xác minh
+    │
+    ├── Planet Footwear International Ltd. · Hong Kong
+    │   ├── Company Number : chưa xác minh
+    │   ├── Directors      : chưa xác minh
+    │   └── Shareholders / parent : chưa xác minh
+    │
+    └── Planet Footwear Dongguan Ltd. · Dongguan, Trung Quốc
+        ├── Tên pháp lý địa phương : chưa xác minh
+        ├── Unified Social Credit Code : chưa xác minh
+        └── Shareholders / legal representative : chưa xác minh
+
+CÁCH ĐỌC
+  Các thực thể trên có liên hệ tên gọi, địa chỉ hoặc chức năng với hệ sinh thái
+  được nghiên cứu, nhưng không được tự động nối vào cây sở hữu. Chỉ cập nhật khi
+  thu được tài liệu đăng ký/cổ đông tại đúng thẩm quyền địa phương.
+
+-------------------------------------------------------------------------------
+9.9. BẢNG ĐỐI CHIẾU – LOẠI QUAN HỆ VÀ TRẠNG THÁI
+-------------------------------------------------------------------------------
+
+QUAN HỆ / THỰC THỂ                         LOẠI QUAN HỆ            TRẠNG THÁI
+----------------------------------------  ----------------------  ----------------------
+Tim → Planet Footwear Holding             Cổ đông 100%            Fusionbase ghi nhận
+Holding → Planet Footwear GmbH            Cổ đông 100%            Fusionbase ghi nhận
+Tim → Plan P Holding                      Cổ đông 100%            Fusionbase ghi nhận
+Plan P Holding → Plan P GmbH              Cổ đông 100%            Fusionbase ghi nhận
+Plan P Holding → Plan P VV GmbH           Cổ đông 100%            Fusionbase ghi nhận
+Plan P Holding → Zebra Bar UG             Tham gia 15%            Registercheck ghi nhận
+Tim → Planet Footwear Holding             Geschäftsführer         Được ghi nhận
+Tim → Planet Footwear GmbH                Geschäftsführer         Được ghi nhận
+Tim → Plan P Holding                      Geschäftsführer         Được ghi nhận
+Tim → Plan P GmbH                         Geschäftsführer         Được ghi nhận
+Tim → Plan P VV GmbH                      Geschäftsführer         Được ghi nhận
+Tim → Dr. Brinkmann Shoes GmbH            Geschäftsführer         Nguồn thứ cấp
+Dr. Florian Biehl → Plan P Holding        Quản lý                  Mâu thuẫn nguồn
+Planet Footwear → Hong Kong               Địa điểm công bố         Chưa rõ pháp nhân mẹ
+Planet Footwear → Dongguan                Địa điểm công bố         Chưa rõ pháp nhân mẹ
+Planet Footwear → Việt Nam                Địa điểm công bố         Cần giấy phép/đăng ký
+IDANA → Planet Footwear GmbH              Đổi tên pháp nhân        Lịch sử HRB
+INDIGO → IDANA                           Sáp nhập                 Lịch sử HRB
+IMAGO → IDANA                            Sáp nhập                 Lịch sử HRB
+Dr. Brinkmann brand → Dr. Brinkmann GmbH  Quan hệ thương hiệu      Chưa chứng minh sở hữu
+
+KẾT LUẬN CỦA HỆ SƠ ĐỒ
+---------------------
+Bản đồ đầy đủ không phải một cây đơn tuyến. Cấu trúc phù hợp là một kiến trúc
+đa lớp gồm hai chuỗi sở hữu được nền tảng ghi nhận; một mạng lưới chức vụ quản
+lý có Tim Piepmeyer là nhân vật điều hành trung tâm; một nhóm địa điểm quốc tế
+được doanh nghiệp công bố; một portfolio thương hiệu; một dòng lịch sử pháp nhân;
+và một số thực thể liên quan đang chờ xác minh quyền sở hữu.
+
+===============================================================================
+10. CÁC ĐIỂM CHƯA THỂ KẾT LUẬN
+===============================================================================
+
+1. Không kết luận Planet Footwear Holding GmbH sở hữu Plan P Holding GmbH hoặc
+   Plan P Holding sở hữu Planet Footwear Holding.
+2. Không kết luận Dr. Brinkmann Shoes GmbH thuộc Planet Footwear Holding chỉ vì
+   cùng địa chỉ, cùng Geschäftsführer hoặc cùng thương hiệu.
+3. Không khẳng định Planet Footwear International Ltd và Planet Footwear Dongguan
+   Ltd là công ty con trực tiếp khi chưa có hồ sơ cổ đông địa phương.
+4. Không khẳng định địa điểm Việt Nam là một GmbH/công ty Việt Nam độc lập; nguồn
+   cũ gọi đây là Representative Office.
+5. Không coi sales contacts theo vùng là CEO/Geschäftsführer của pháp nhân.
+6. Không coi Dr. Florian Biehl là cổ đông của Plan P Holding khi chưa có danh sách
+   cổ đông chứng minh; vai trò quản lý cũng đang có xung đột nguồn.
+7. Không gọi năm 1978 là năm thành lập pháp nhân IDANA/Planet Footwear. Đây là
+   mốc lịch sử thương mại do doanh nghiệp tự công bố.
+8. Không coi INDIGO/IMAGO là công ty con hiện tại; hồ sơ HRB 28810 ghi nhận các
+   giao dịch sáp nhập vào IDANA trong tháng 01/2021.
+9. Không đưa Impuls Schuhe GmbH vào cấu trúc hiện tại; pháp nhân đã bị xóa và
+   quan hệ sở hữu không được chứng minh trong hồ sơ này.
+10. Không gọi Tim Piepmeyer là UBO theo định nghĩa pháp lý đã được cơ quan có thẩm
+    quyền xác nhận chỉ dựa trên phép tính của Fusionbase. Cách diễn đạt đúng là
+    “Fusionbase ghi nhận Tim Piepmeyer sở hữu 100%/là beneficial owner được tính”.
+
+===============================================================================
+11. KẾ HOẠCH XÁC MINH TIẾP THEO – THEO THỨ TỰ ƯU TIÊN
+===============================================================================
+
+ƯU TIÊN 1 – CHỐT SỞ HỮU VÀ QUẢN TRỊ TẠI ĐỨC
+------------------------------------------
+A. Planet Footwear Holding GmbH – HRB 217501
+   1) Aktueller Registerauszug.
+   2) Gesellschafterliste mới nhất.
+   3) Gesellschaftsvertrag / các sửa đổi hiện hành.
+   4) Jahresabschluss mới nhất đã công bố.
+
+B. Planet Footwear GmbH – HRB 28810
+   1) Aktueller Registerauszug.
+   2) Gesellschafterliste mới nhất.
+   3) Chronologischer Registerauszug.
+   4) Jahresabschluss mới nhất đã công bố.
+
+C. Plan P Holding GmbH – HRB 217036
+   1) Aktueller Registerauszug – xác định dứt điểm Tim/Biehl.
+   2) Chronologischer Registerauszug – giải quyết các mốc đăng ký và tiền nhiệm.
+   3) Gesellschafterliste mới nhất – xác nhận tỷ lệ và cổ đông hiện hành.
+   4) Jahresabschluss mới nhất đã công bố.
+
+D. Plan P GmbH – HRB 217063
+   1) Aktueller Registerauszug.
+   2) Gesellschafterliste mới nhất.
+
+E. Plan P VV GmbH – HRB 217079
+   1) Aktueller Registerauszug.
+   2) Gesellschafterliste mới nhất.
+
+F. Zebra Bar UG – HRB 219948
+   1) Gesellschafterliste xác nhận 15% và cổ đông còn lại.
+   2) Aktueller Registerauszug; Geschäftsführer; Unternehmensgegenstand.
+
+G. Dr. Brinkmann Shoes GmbH – HRB 38547
+   1) Gesellschafterliste nộp ngày 29/06/2026.
+   2) Aktueller Registerauszug.
+   3) Gesellschaftsvertrag ngày 06/05/2026.
+   4) Xác định cổ đông trực tiếp và chuỗi sở hữu cuối cùng.
+
+ƯU TIÊN 2 – XÁC MINH PHÁP NHÂN QUỐC TẾ
+--------------------------------------
+H. Hong Kong
+   1) Company Number của Planet Footwear International Ltd.
+   2) Company Particulars Report / Annual Return.
+   3) Directors, shareholders và Significant Controllers Register theo phạm vi
+      được phép truy cập.
+   4) Quan hệ công ty mẹ với Planet Footwear GmbH/Planet Footwear Holding GmbH.
+
+I. Dongguan, Trung Quốc
+   1) Tên pháp lý tiếng Trung.
+   2) Unified Social Credit Code.
+   3) Business Licence.
+   4) Legal Representative, shareholders, controlling shareholder và parent entity.
+
+J. Việt Nam
+   1) Giấy phép thành lập văn phòng đại diện hoặc giấy tờ đăng ký hoạt động.
+   2) Mã số/giấy phép, người đứng đầu, thương nhân nước ngoài chủ quản.
+   3) Xác nhận địa điểm Việt Nam thuộc pháp nhân Hong Kong hay một đơn vị khác.
+
+ƯU TIÊN 3 – LỊCH SỬ VÀ THƯƠNG HIỆU
+----------------------------------
+K. IDANA Schuhe GmbH – hồ sơ lịch sử Hagen HRB 3308 và chuyển sang Dortmund.
+L. INDIGO Schuhe GmbH – HRB 28807, hồ sơ sáp nhập.
+M. IMAGO Schuhe & Accessoires GmbH – HRB 28809, hồ sơ sáp nhập.
+N. Impuls Schuhe GmbH – HRB 28811, hồ sơ xóa và thanh lý.
+O. Tra cứu nhãn hiệu tại EUIPO, DPMA và WIPO nếu cần xác định chủ sở hữu nhãn hiệu.
+
+QUY TẮC ĐÓNG ĐIỂM
+-----------------
+Một nhánh chỉ được đánh dấu “đã xác minh” khi tối thiểu có:
+- Số đăng ký pháp nhân khớp.
+- Registerauszug hiện hành khớp người đại diện/quản lý.
+- Gesellschafterliste hiện hành xác nhận cổ đông và tỷ lệ.
+- Quan hệ công ty mẹ–con nối được bằng tài liệu cổ đông của cả hai đầu.
+- Ngày hiệu lực và trạng thái pháp nhân được ghi rõ.
+
+===============================================================================
+12. DANH MỤC NGUỒN VÀ ĐƯỜNG DẪN
+===============================================================================
+
+LƯU Ý VỀ NGUỒN
+  Ngày truy cập/đối chiếu: 23/11/2026.
+  Các trang dữ liệu tư nhân có thể cập nhật hoặc điều chỉnh sau ngày này.
+  Đường dẫn chính thức của cơ quan đăng ký được ưu tiên để tải tài liệu gốc.
+
+[S01] PLANET FOOTWEAR – WEBSITE CHÍNH THỨC
+URL: https://planet-footwear.com/
+Dùng cho: mô tả hoạt động B2B, địa điểm Đức/Hong Kong/Dongguan/Việt Nam,
+          đầu mối sales, email và thông tin liên hệ do doanh nghiệp công bố.
+Loại nguồn: D – Công bố của doanh nghiệp.
+
+[S02] IDANA GROUP / PLANET FOOTWEAR – WEBSITE
+URL: https://www.idana-group.de/idana-group/
+Dùng cho: mốc thương mại từ 1978 do doanh nghiệp tự công bố; mô tả Planet
+          Footwear Vietnam là Representative Office; các địa chỉ quốc tế.
+Loại nguồn: D – Công bố của doanh nghiệp.
+
+[S03] HANDELSREGISTER – CỔNG ĐĂNG KÝ DOANH NGHIỆP ĐỨC
+URL: https://www.handelsregister.de/
+Dùng cho: tải aktueller/chronologischer/historischer Registerauszug,
+          Gesellschafterliste, Gesellschaftsvertrag và hồ sơ đăng ký gốc.
+Loại nguồn: A – Nguồn chính thức.
+
+[S04] UNTERNEHMENSREGISTER – CỔNG CÔNG BỐ DOANH NGHIỆP ĐỨC
+URL: https://www.unternehmensregister.de/
+Dùng cho: Jahresabschluss, báo cáo tài chính và tài liệu công bố doanh nghiệp.
+Loại nguồn: A – Nguồn chính thức.
+
+[S05] PLANET FOOTWEAR HOLDING GmbH – FUSIONBASE
+URL: https://fusionbase.com/de/data/organization/b909143ed0842515b2a927ce164532fa/Planet%2BFootwear%2BHolding%2BGmbH
+Dùng cho: HRB 217501; địa chỉ Osnabrück; ngày đăng ký; vốn 25.000 EUR;
+          Tim Piepmeyer 100%; Planet Footwear GmbH 100%; mục đích holding.
+Loại nguồn: C – Nền tảng tổng hợp doanh nghiệp.
+
+[S06] PLANET FOOTWEAR GmbH – FUSIONBASE
+URL: https://fusionbase.com/de/data/organization/2940d6a23dfb38268940985ddec19012/Planet%20Footwear%20GmbH
+Dùng cho: HRB 28810; tên trước đây IDANA Schuhe GmbH; Tim Piepmeyer là
+          Geschäftsführer; Planet Footwear Holding GmbH nắm 100%; vốn 2 triệu EUR.
+Loại nguồn: C – Nền tảng tổng hợp doanh nghiệp.
+
+[S07] PLANET FOOTWEAR GmbH – CHRONOLOGISCHER AUSZUG (HANDELSREGISTER.LIVE)
+URL: https://handelsregister.live/hrb/nordrhein-westfalen/ag-dortmund/28810/planet-footwear-gmbh
+Dùng cho: bản ghi lịch sử HRB 28810; hợp đồng 19/12/1995; chuyển Hagen–Dortmund;
+          Tim Piepmeyer; các giao dịch sáp nhập 2021; đổi tên năm 2023.
+Lưu ý: trang ghi rõ dữ liệu được xử lý lại và không phải bản trích lục chính thức.
+Loại nguồn: B – Bản hiển thị lại dữ liệu đăng ký.
+
+[S08] PLAN P HOLDING GmbH – FUSIONBASE
+URL: https://fusionbase.com/de/data/organization/2ec701708d8189986d40d594440c92b3/plan-p-holding-gmbh
+Dùng cho: HRB 217036; ngày đăng ký 21/12/2021; Tim Piepmeyer 100%;
+          Plan P GmbH 100%; Plan P VV GmbH 100%; mục đích Führungsholding.
+Loại nguồn: C – Nền tảng tổng hợp doanh nghiệp.
+
+[S09] PLAN P HOLDING GmbH – REGISTERCHECK
+URL: https://www.registercheck.de/companies/plan-p-holding-gmbh
+Dùng cho: HRB 217036; vốn; Tim Piepmeyer là Geschäftsführer; 100% Plan P GmbH;
+          100% Plan P VV GmbH; 15% Zebra Bar UG; mạng lưới các nhiệm vụ quản lý.
+Loại nguồn: C – Nền tảng tổng hợp doanh nghiệp.
+
+[S10] PLAN P HOLDING GmbH – COMPANYHOUSE
+URL: https://www.companyhouse.de/en/Plan-P-Holding-GmbH-Osnabrueck
+Dùng cho: danh sách Managers có Tim Piepmeyer và Dr. Florian Biehl; Biehl được
+          hiển thị bắt đầu 16/12/2021; timeline hiển thị thêm mốc 29/03/2022;
+          tài liệu và lịch sử công bố của pháp nhân.
+Lưu ý: dữ liệu quản lý và mốc đăng ký mâu thuẫn với Fusionbase/Registercheck;
+          cần HRB excerpt để xác định.
+Loại nguồn: C – Nền tảng tổng hợp doanh nghiệp.
+
+[S11] PLAN P GmbH – FUSIONBASE
+URL: https://fusionbase.com/de/data/organization/34afc78a3d36652d1a72a45acb3357ba/plan-p-gmbh
+Dùng cho: HRB 217063; ngày đăng ký; Tim Piepmeyer là Geschäftsführer;
+          Plan P Holding GmbH sở hữu 100%; đối tượng hoạt động bất động sản.
+Loại nguồn: C – Nền tảng tổng hợp doanh nghiệp.
+
+[S12] PLAN P VV GmbH – FUSIONBASE
+URL: https://fusionbase.com/de/data/organization/a5968bfaaaf6c84449b23baf8280740f/plan-p-vv-gmbh
+Dùng cho: HRB 217079; ngày đăng ký; Tim Piepmeyer là Geschäftsführer;
+          Plan P Holding GmbH sở hữu 100%; đối tượng nắm giữ/quản lý tài sản.
+Loại nguồn: C – Nền tảng tổng hợp doanh nghiệp.
+
+[S13] DR. BRINKMANN SHOES GmbH – ONLINE-HANDELSREGISTER
+URL: https://www.online-handelsregister.de/handelsregisterauszug/nw/Dortmund/HRB/38547/Dr-Brinkmann-Shoes-GmbH
+Dùng cho: HRB 38547; trạng thái active; ngày đăng ký 29/06/2026; địa chỉ;
+          vốn 25.000 EUR; Tim Piepmeyer là Geschäftsführer; mục đích kinh doanh.
+Lưu ý: chưa truy xuất/nội dung danh sách cổ đông; không xác nhận ownership.
+Loại nguồn: B/C – Trang tra cứu dữ liệu đăng ký.
+
+[S14] PLAN P GmbH – OPENREGISTER
+URL: https://openregister.de/company/DE-HRB-P3313-217063
+Dùng cho: HRB 217063; ngày đăng ký 27/12/2021; vốn 25.000 EUR; Tim Piepmeyer;
+          danh mục tài liệu Gesellschafterliste và Satzung có liệt kê.
+Loại nguồn: B/C – Dữ liệu đăng ký được hiển thị lại.
+
+[S15] INDIGO Schuhe GmbH – ONLINE-HANDELSREGISTER
+URL: https://www.online-handelsregister.de/handelsregisterauszug/nw/Dortmund/HRB/28807/INDIGO-Schuhe-GmbH
+Dùng cho: thông tin pháp nhân lịch sử và trạng thái đã xóa.
+Loại nguồn: B/C – Trang tra cứu dữ liệu đăng ký.
+
+[S16] IMAGO Schuhe & Accessoires GmbH – ONLINE-HANDELSREGISTER
+URL: https://www.online-handelsregister.de/handelsregisterauszug/nw/Dortmund/HRB/28809/IMAGO-Schuhe-Accessoires-GmbH
+Dùng cho: thông tin pháp nhân lịch sử và trạng thái đã xóa.
+Loại nguồn: B/C – Trang tra cứu dữ liệu đăng ký.
+
+[S17] Impuls Schuhe GmbH – ONLINE-HANDELSREGISTER
+URL: https://www.online-handelsregister.de/handelsregisterauszug/nw/Dortmund/HRB/28811/Impuls-Schuhe-GmbH
+Dùng cho: HRB 28811; trạng thái đã xóa; lịch sử pháp nhân.
+Loại nguồn: B/C – Trang tra cứu dữ liệu đăng ký.
+
+===============================================================================
+13. THUẬT NGỮ PHÁP LÝ ĐỨC–VIỆT
+===============================================================================
+
+GmbH
+  Công ty trách nhiệm hữu hạn theo pháp luật Đức.
+
+UG (haftungsbeschränkt)
+  Dạng công ty trách nhiệm hữu hạn doanh nghiệp (Unternehmergesellschaft),
+  có trách nhiệm hữu hạn; không đồng nhất với GmbH thông thường.
+
+HRB
+  Số đăng ký của pháp nhân thuộc nhóm đăng ký thương mại B (Handelsregister B).
+  Luôn cần ghép với tên tòa án đăng ký (Amtsgericht) và địa phương.
+
+Gesellschafter
+  Thành viên/cổ đông góp vốn của GmbH.
+
+Gesellschafterliste
+  Danh sách cổ đông/thành viên góp vốn được nộp vào hồ sơ đăng ký.
+
+Geschäftsführer
+  Giám đốc điều hành/người quản lý theo luật của GmbH; có thể là người đại diện.
+  Chức danh này không tự động chứng minh người đó sở hữu cổ phần.
+
+Prokurist / Prokura
+  Người được trao quyền đại diện thương mại theo Prokura; phạm vi quyền hạn
+  được quy định bởi pháp luật và việc đăng ký/ủy quyền. Không mặc nhiên là CEO.
+
+Liquidator
+  Người thanh lý pháp nhân trong quá trình giải thể/thanh lý.
+
+Führungsholding
+  Holding điều phối/quản lý tập trung các khoản đầu tư hoặc doanh nghiệp tham gia.
+
+Wirtschaftlich Berechtigter / UBO
+  Cá nhân có quyền sở hữu hoặc kiểm soát cuối cùng theo tiêu chí pháp luật áp dụng.
+  Cần phân biệt xác định theo tài liệu pháp lý và phép tính/ước lượng của nền tảng.
+
+Aktueller Registerauszug
+  Bản trích lục đăng ký hiện hành.
+
+Chronologischer Registerauszug
+  Bản trích lục thể hiện lịch sử các lần đăng ký.
+
+Gesellschaftsvertrag / Satzung
+  Hợp đồng công ty/điều lệ.
+
+Jahresabschluss
+  Báo cáo tài chính năm.
+
+===============================================================================
+14. NHẬT KÝ HIỆU CHỈNH VÀ KẾT LUẬN CUỐI
+===============================================================================
+
+14.1. CÁC NÂNG CẤP SO VỚI BẢN TRƯỚC
+- v2.2: mở rộng cây đơn thành bộ sơ đồ đa lớp: sở hữu, quản trị, quốc tế,
+  lịch sử pháp nhân, thương hiệu, sales management và thực thể chưa định vị.
+- Tách “bản đồ phạm vi nghiên cứu” khỏi “sơ đồ sở hữu pháp lý”.
+- Bổ sung bảng loại quan hệ để tránh nhầm sở hữu, điều hành và hiện diện.
+----------------------------------
+- Chuẩn hóa tiếng Việt có dấu và cách viết tên pháp nhân.
+- Tái bố trí toàn bộ sơ đồ sở hữu, quản trị và nhóm pháp nhân chưa xác minh bằng cây Unicode;
+  căn chỉnh các nhánh cha–con, tỷ lệ sở hữu và trạng thái quan hệ để dễ đọc trong TXT.
+- Tách sơ đồ sở hữu khỏi sơ đồ nhân sự điều hành và sales.
+- Tách hai holding thành hai nhánh song song; không tạo quan hệ mẹ–con không có
+  chứng cứ.
+- Giữ xung đột dữ liệu về Dr. Florian Biehl và gắn trạng thái cần xác minh.
+- Tách Dr. Brinkmann Shoes GmbH khỏi chuỗi sở hữu đã biết.
+- Không gộp văn phòng quốc tế thành công ty con đã được xác minh.
+- Ghi rõ nguồn nào là cơ quan chính thức, nguồn dữ liệu thứ cấp và website công ty.
+- Không gọi dữ liệu UBO do nền tảng tính toán là xác nhận UBO chính thức.
+- Bổ sung kế hoạch lấy tài liệu gốc và tiêu chí đóng xác minh.
+
+14.2. KẾT LUẬN CUỐI
+-------------------
+TẠI NGÀY 23/11/2026, dữ liệu nguồn mở hiện có ủng hộ cấu trúc sau:
+
+A. Planet Footwear Holding GmbH (HRB 217501) được Fusionbase ghi nhận do Tim
+   Piepmeyer sở hữu 100%; holding này được ghi nhận sở hữu 100% Planet Footwear
+   GmbH (HRB 28810). Tim Piepmeyer được ghi nhận là Geschäftsführer của cả hai.
+
+B. Plan P Holding GmbH (HRB 217036) được Fusionbase ghi nhận do Tim Piepmeyer
+   sở hữu 100%; holding này được ghi nhận sở hữu 100% Plan P GmbH và Plan P VV
+   GmbH. Registercheck ghi thêm 15% tại Zebra Bar UG. Tình trạng Dr. Florian
+   Biehl trong vai trò quản lý cần giải quyết bằng bản trích lục hiện hành.
+
+C. Dr. Brinkmann Shoes GmbH (HRB 38547) là pháp nhân đăng ký năm 2026, Tim
+   Piepmeyer được ghi nhận là Geschäftsführer; cổ đông và quan hệ sở hữu chưa
+   được xác minh.
+
+D. Hong Kong, Dongguan và Việt Nam là các địa điểm do website doanh nghiệp công
+   bố. Chưa đủ hồ sơ địa phương để lập chuỗi sở hữu quốc tế.
+
+Do đó, kết luận chính xác nhất không phải “đã xác minh toàn bộ một tập đoàn duy
+nhất”, mà là: ĐÃ DỰNG ĐƯỢC HAI NHÁNH SỞ HỮU RIÊNG CÙNG QUY VỀ TIM PIEPMEYER THEO
+DỮ LIỆU DOANH NGHIỆP TỔNG HỢP; một pháp nhân Dr. Brinkmann và các đơn vị quốc tế
+còn cần hồ sơ bổ sung để xác định vị trí chính xác.
+
+ĐIỀU KIỆN ĐỂ NÂNG BẢN ĐỒ LÊN MỨC ĐÃ XÁC MINH PHÁP LÝ
+  Lấy và kiểm tra bản aktueller Registerauszug cùng Gesellschafterliste cho các
+  HRB 217501, 28810, 217036, 217063, 217079, 219948 và 38547; sau đó lấy hồ sơ
+  đăng ký cổ đông tương ứng tại Hong Kong, Trung Quốc và Việt Nam. Chỉ sau bước
+  đó mới có thể kết luận toàn bộ chuỗi sở hữu trực tiếp/gián tiếp và người kiểm
+  soát cuối cùng trên cơ sở tài liệu gốc.
+
+--- HẾT HỒ SƠ ---
